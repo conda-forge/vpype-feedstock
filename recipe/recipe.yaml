@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: vpype
-  version: 1.15.0
+  version: "1.16.0"
   python_min: 3.11
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/vpype-${{ version }}.tar.gz
-  sha256: 090a1f88c888238df0744de0179b9d9f3829cd88bac60b88490e3e397a84aed3
+  sha256: ec389fe092b0373a4ebc96c76f900f871d4ed211833229cf97eadca8cdb8818f
 
 build:
   number: 0
